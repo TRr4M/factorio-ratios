@@ -1,0 +1,302 @@
+[
+    {
+        "name": "Piercing Rounds Magazine",
+        "duration": 6,
+        "machine": "Assembling Machine 3",
+        "inputs": {
+            "Copper Plate": 2,
+            "Steel Plate": 1,
+            "Firearm Magazine": 2
+        },
+        "outputs": {
+            "Piercing Rounds Magazine": 2
+        }
+    },
+    {
+        "name": "Firearm Magazine",
+        "duration": 1,
+        "machine": "Assembling Machine 3",
+        "inputs": {
+            "Iron Plate": 4
+        },
+        "outputs": {
+            "Firearm Magazine": 1
+        }
+    },
+    {
+        "name": "Copper Plate",
+        "duration": 3.2,
+        "machine": "Electric Furnace",
+        "inputs": {
+            "Copper Ore": 1
+        },
+        "outputs": {
+            "Copper Plate": 1
+        }
+    },
+    {
+        "name": "Advanced Metallic Asteroid Crushing",
+        "duration": 5,
+        "machine": "Crusher",
+        "inputs": {
+            "Metallic Asteroid Chunk": 1
+        },
+        "outputs": {
+            "Iron Ore": 10,
+            "Copper Ore": 4,
+            "Metallic Asteroid Chunk": 0.05
+        }
+    },
+    {
+        "name": "Casting Copper",
+        "duration": 3.2,
+        "machine": "Foundry",
+        "inputs": {
+            "Molten Copper": 20
+        },
+        "outputs": {
+            "Copper Plate": 2
+        }
+    },
+    {
+        "name": "Copper Ore Melting",
+        "duration": 32,
+        "machine": "Foundry",
+        "inputs": {
+            "Copper Ore": 50,
+            "Calcite": 1
+        },
+        "outputs": {
+            "Molten Copper": 500
+        }
+    },
+    {
+        "name": "Metallic Asteroid Crushing",
+        "duration": 2,
+        "machine": "Crusher",
+        "inputs": {
+            "Metallic Asteroid Chunk": 1
+        },
+        "outputs": {
+            "Iron Ore": 20,
+            "Metallic Asteroid Chunk": 0.2
+        }
+    },
+    {
+        "name": "Steel Plate",
+        "duration": 16,
+        "machine": "Electric Furnace",
+        "inputs": {
+            "Iron Plate": 5
+        },
+        "outputs": {
+            "Steel Plate": 1
+        }
+    },
+    {
+        "name": "Casting Steel",
+        "duration": 3.2,
+        "machine": "Foundry",
+        "inputs": {
+            "Molten Iron": 30
+        },
+        "outputs": {
+            "Steel Plate": 1
+        }
+    },
+    {
+        "name": "Iron Ore Melting",
+        "duration": 32,
+        "machine": "Foundry",
+        "inputs": {
+            "Iron Ore": 50,
+            "Calcite": 1
+        },
+        "outputs": {
+            "Molten Iron": 500
+        }
+    },
+    {
+        "name": "Iron Plate",
+        "duration": 3.2,
+        "machine": "Electric Furnace",
+        "inputs": {
+            "Iron Ore": 1
+        },
+        "outputs": {
+            "Iron Plate": 1
+        }
+    },
+    {
+        "name": "Casting Iron",
+        "duration": 3.2,
+        "machine": "Foundry",
+        "inputs": {
+            "Molten Iron": 20
+        },
+        "outputs": {
+            "Iron Plate": 2
+        }
+    },
+    {
+        "name": "Advanced Oxide Asteroid Crushing",
+        "duration": 5,
+        "machine": "Crusher",
+        "inputs": {
+            "Oxide Asteroid Chunk": 1
+        },
+        "outputs": {
+            "Ice": 3,
+            "Calcite": 2,
+            "Oxide Asteroid Chunk": 0.05
+        }
+    },
+    {
+        "name": "Oxide Asteroid Crushing",
+        "duration": 2,
+        "machine": "Crusher",
+        "inputs": {
+            "Oxide Asteroid Chunk": 1
+        },
+        "outputs": {
+            "Ice": 5,
+            "Oxide Asteroid Chunk": 0.2
+        }
+    },
+    {
+        "name": "Explosive Rocket",
+        "duration": 8,
+        "machine": "Assembling Machine 3",
+        "inputs": {
+            "Explosives": 2,
+            "Rocket": 1
+        },
+        "outputs": {
+            "Explosive Rocket": 1
+        }
+    },
+    {
+        "name": "Explosives",
+        "duration": 4,
+        "machine": "Chemical Plant",
+        "inputs": {
+            "Coal": 1,
+            "Sulfur": 1,
+            "Water": 10
+        },
+        "outputs": {
+            "Explosives": 2
+        }
+    },
+    {
+        "name": "Coal Synthesis",
+        "duration": 2,
+        "machine": "Chemical Plant",
+        "inputs": {
+            "Sulfur": 1,
+            "Carbon": 5,
+            "Water": 10
+        },
+        "outputs": {
+            "Coal": 1
+        }
+    },
+    {
+        "name": "Ice Melting",
+        "duration": 1,
+        "machine": "Chemical Plant",
+        "inputs": {
+            "Ice": 1
+        },
+        "outputs": {
+            "Water": 20
+        }
+    },
+    {
+        "name": "Rocket",
+        "duration": 4,
+        "machine": "Assembling Machine 3",
+        "inputs": {
+            "Iron Plate": 2,
+            "Explosives": 1
+        },
+        "outputs": {
+            "Rocket": 1
+        }
+    },
+    {
+        "name": "Carbonic Asteroid Crushing",
+        "duration": 2,
+        "machine": "Crusher",
+        "inputs": {
+            "Carbonic Asteroid Chunk": 1
+        },
+        "outputs": {
+            "Carbon": 10,
+            "Carbonic Asteroid Chunk": 0.2
+        }
+    },
+    {
+        "name": "Advanced Carbonic Asteroid Crushing",
+        "duration": 5,
+        "machine": "Crusher",
+        "inputs": {
+            "Carbonic Asteroid Chunk": 1
+        },
+        "outputs": {
+            "Carbon": 5,
+            "Sulfur": 2,
+            "Carbonic Asteroid Chunk": 0.05
+        }
+    },
+    {
+        "name": "Thruster Fuel",
+        "duration": 2,
+        "machine": "Chemical Plant",
+        "inputs": {
+            "Carbon": 2,
+            "Water": 10
+        },
+        "outputs": {
+            "Thruster Fuel": 75
+        }
+    },
+    {
+        "name": "Thruster Oxidizer",
+        "duration": 2,
+        "machine": "Chemical Plant",
+        "inputs": {
+            "Iron Ore": 2,
+            "Water": 10
+        },
+        "outputs": {
+            "Thruster Oxidizer": 75
+        }
+    },
+    {
+        "name": "Advanced Thruster Fuel",
+        "duration": 10,
+        "machine": "Chemical Plant",
+        "inputs": {
+            "Carbon": 2,
+            "Calcite": 1,
+            "Water": 100
+        },
+        "outputs": {
+            "Thruster Fuel": 1500
+        }
+    },
+    {
+        "name": "Advanced Thruster Oxidizer",
+        "duration": 10,
+        "machine": "Chemical Plant",
+        "inputs": {
+            "Iron Ore": 2,
+            "Calcite": 1,
+            "Water": 100
+        },
+        "outputs": {
+            "Thruster Oxidizer": 1500
+        }
+    }
+]
